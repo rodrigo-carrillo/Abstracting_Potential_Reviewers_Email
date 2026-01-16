@@ -1,0 +1,17 @@
+# Files
+_old/
+config.json
+.gradio/
+
+# System files
+.DS_Store
+*.tmp
+
+# Temporary Output
+*.log
+*.Rhistory
+__pycache__/
+
+# Large Datafile
+*.csv
+*.xlsx
