@@ -12,6 +12,9 @@ This application will assist you in obtaining a list of potential “suggested r
 
 This solution has been implemented: <https://huggingface.co/spaces/rodrigocarrillo/ReviewersEmail>
 
+<img width="1894" height="934" alt="Screenshot 2026-01-15 at 6 59 31 PM" src="https://github.com/user-attachments/assets/ac532fa6-7dc6-4c2c-8fca-d31025b9a89e" />
+
+
 ## Instructions:
 
 1.  Paste the list of references from your manuscript. The references can be in any format. The system should be able to identify the titles to run a PubMed search to check when the email address is available.
